@@ -20,7 +20,7 @@ sudo chown root:root ./Ubuntu.sh ./Ubuntu.conf
 ```bash
 sudo chmod 770 ./Ubuntu.sh ./Ubuntu.conf
 ```
-5. Edit the config file (if needed) [nano or gedit may be used in place of vi]
+5. Edit the config file (if needed) \[nano or gedit may be used in place of vi\]
 '''bash
 sudo vi ./Ubuntu.conf
 '''
