@@ -1,7 +1,3 @@
-# Installation
-
-***
-
 ## Linux
 1. Switch to the /home/\<User\>/Downloads directory
 ```bash
