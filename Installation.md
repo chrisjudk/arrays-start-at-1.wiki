@@ -21,9 +21,9 @@ sudo chown root:root ./Ubuntu.sh ./Ubuntu.conf
 sudo chmod 770 ./Ubuntu.sh ./Ubuntu.conf
 ```
 5. Edit the config file (if needed) \[nano or gedit may be used in place of vi\]
-'''bash
+```bash
 sudo vi ./Ubuntu.conf
-'''
+```
 6. Run the file
 ```bash
 sudo ./Ubuntu.sh
