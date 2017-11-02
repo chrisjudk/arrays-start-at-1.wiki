@@ -1,5 +1,4 @@
-# To Do
-## Linux
+# Linux
 - [ ] automate adding users and changing passwords?
 - [x] correct the sed command for "Permit root login"
 - [x] append the following to /etc/pam.d/common-auth
@@ -16,5 +15,5 @@
   - [x] Install auditd
   - [ ] configure /etc/audit/auditd.conf
 - [ ] group management
-## Windows
+# Windows
 - [ ] start working on powershell script
