@@ -6,7 +6,7 @@ cd ~/Downloads
 2. Download the Ubuntu.sh file
 	- Stable version
 		```bash
-		wget https://raw.githubusercontent.com/chrisjudk/arrays-start-at-1/master/Ubuntu.sh
+		wget https://raw.githubusercontent.com/chrisjudk/arrays-start-at-1/master/Ubuntu.sh https://raw.githubusercontent.com/chrisjudk/arrays-start-at-1/master/Ubuntu.conf
 		```
 	- Testing version
 		```bash
