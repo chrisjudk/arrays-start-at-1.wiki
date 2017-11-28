@@ -17,5 +17,6 @@
 - [ ] group management
 - [ ] unattended-upgrades
 - [ ] ss -ln
+- [ ] Search for 'john the ripper'
 # Windows
-- [ ] start working on powershell script
+- [x] start working on Powershell script
