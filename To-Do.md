@@ -15,5 +15,7 @@
   - [x] Install auditd
   - [ ] configure /etc/audit/auditd.conf
 - [ ] group management
+- [ ] unattended-upgrades
+- [ ] ss -ln
 # Windows
 - [ ] start working on powershell script
