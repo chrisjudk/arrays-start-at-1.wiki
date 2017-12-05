@@ -20,3 +20,4 @@
 - [ ] Search for 'john the ripper'
 # Windows
 - [x] start working on Powershell script
+- [ ] Pull additional script(s)
