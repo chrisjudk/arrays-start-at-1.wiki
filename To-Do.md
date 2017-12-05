@@ -15,7 +15,11 @@
   - [x] Install auditd
   - [ ] configure /etc/audit/auditd.conf
 - [ ] group management
-- [ ] unattended-upgrades
+- [ ] setup unattended-upgrades
+  - [x] Install unattended-upgrades
+  - [x] Enable Unattended-upgrades
+  - [ ] Configure unattended-upgrades
+  - [ ] Automatically run unattended-upgrades
 - [ ] ss -ln
 - [ ] Search for 'john the ripper'
 # Windows
