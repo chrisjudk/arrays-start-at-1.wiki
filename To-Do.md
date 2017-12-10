@@ -22,6 +22,7 @@
   - [ ] Automatically run unattended-upgrades
 - [ ] ss -ln
 - [ ] Search for 'john the ripper'
+- [ ] Replace 'apt-get upgrade -y' with 'apt-get dist-upgrade -y'
 # Windows
 - [x] start working on Powershell script
 - [ ] Pull additional script(s)
