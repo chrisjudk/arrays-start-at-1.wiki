@@ -20,7 +20,7 @@
   - [x] Enable Unattended-upgrades
   - [ ] Configure unattended-upgrades
   - [ ] Automatically run unattended-upgrades
-- [ ] ss -ln
+- [ ] ```bash ss -ln ```
 - [ ] Search for 'john the ripper'
 - [ ] Replace 'apt-get upgrade -y' with 'apt-get dist-upgrade -y'
 # Windows
