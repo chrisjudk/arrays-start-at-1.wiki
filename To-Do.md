@@ -1,4 +1,4 @@
-Keeping this page, but all to-do items have been moved to the issues section of the repo. Any new changes should be proposed there instead of on this page
+I will be keeping this page here, but all to-do items have been moved to the issues section of the repository. Any new changes should be proposed there instead of on this page.
 
 # Linux
 - [ ] automate adding users and changing passwords?
